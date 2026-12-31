@@ -3,3 +3,6 @@
 ## plan dosa
 * Dosa batter
 * light oil add
+
+## karma dosa
+* dosa batter 
