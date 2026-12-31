@@ -7,4 +7,4 @@
 ## karma dosa
 * dosa batter 
 * oil is added
-* karam
+* erra karam
